@@ -1,0 +1,58 @@
+.parent{
+    height: 720px;
+}
+
+.image{
+    width:48%;
+    height: 720px;
+    margin-right: 30px;
+    align-items: center;
+    /* background-color: blue; */
+    display: inline-block;
+    vertical-align: middle;
+}
+.image img{
+    height: 720px;
+   
+}
+.forms{
+    width: 48%;
+    height: 720px;
+    display: inline-block;
+    vertical-align: middle;
+    /* background-color: brown; */
+}
+.forms h1{
+    margin-left: 50px;
+    
+}
+
+.line{
+    width: 70%;
+    height: 3px;
+    background-color: rgb(229, 53, 53);
+}
+
+.form{
+    margin: 30px;
+}
+
+
+.checkbox{
+     margin: 30px;
+   
+
+} 
+.box{
+    margin-left:130px ;
+}
+
+.button button{
+     margin-left: 160px;
+    
+     align-items: center;
+}
+.checkbox label{
+    margin-right: 10px;
+}
+

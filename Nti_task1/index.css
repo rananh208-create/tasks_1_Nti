@@ -1,0 +1,64 @@
+
+.grandparent{
+    background-color: rgb(116, 116, 206);/*لون الخلفيه*/
+}
+.head {
+    margin-bottom: 0;
+    background-color:rgb(4, 81, 101)/*جزء العنوان اديته لون مختلف عن الخلفيه */
+}
+
+.head h1{
+    color: rgb(228, 189, 32);/*غيرت لون العنوان*/
+}
+
+.head p{
+    margin-bottom: 0;
+    margin-top: 0;
+    color:white; /*غيرت لون النص*/
+}
+
+.parent{
+    width: 100%;
+    display: inline-block;
+}
+
+.parent1{
+    width: 48%;
+    display: inline-block;
+    
+}
+
+.child11{
+  
+  
+    
+}
+.child11 p{
+    width: 45%;
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0 10px;
+   
+}
+.child11 img{
+    width: 45%;
+    height: 15%;
+    display: inline-block;
+    vertical-align: middle;
+    
+    
+}
+
+/*نص الصفحه التاني*/
+
+.parent2{
+    width: 48%;
+    display: inline-block;
+    
+}
+
+
+
+
+
+
